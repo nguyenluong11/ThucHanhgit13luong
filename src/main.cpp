@@ -12,4 +12,6 @@ void loop() {
     int value = analogRead(SENSOR_PIN);
     if (value > threshold)
         digitalWrite(LED_PIN, HIGH);
+    else
+        digitalWrite(LED_PIN, LOW);
 }
